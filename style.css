@@ -1,0 +1,102 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at center, #0f2027, #203a43, #2c5364); /* Midnight Space */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+
+.form-box {
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  width: 320px;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Headings */
+.form-box h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Input fields */
+.form-box input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.form-box input::placeholder {
+  color: #ccc;
+}
+
+
+.form-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a90e2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-box button:hover {
+  background-color: #357abd;
+}
+
+.form-box p {
+  margin-top: 15px;
+  font-size: 0.9em;
+  text-align: center;
+}
+
+.form-box a {
+  color: #4a90e2;
+  text-decoration: none;
+  margin-left: 5px;
+}
+
+.form-box a:hover {
+  text-decoration: underline;
+}
+
+.form-box {
+  display: none;
+}
+
+
+.form-box.active {
+  display: block;
+}
